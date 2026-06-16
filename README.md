@@ -12,3 +12,4 @@ The system incorporates robust **Object-Oriented Programming (OOP)** principles 
 ### 👤 Profile & System Administration
 * **Dual-Portal Interface:** Tabbed workspace separating **Doctor System** and **Student System** for better data segregation.
 * **Enc
+*
